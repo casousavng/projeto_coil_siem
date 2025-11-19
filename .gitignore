@@ -1,0 +1,31 @@
+# Ficheiros e pastas gerados/privados
+*.pkl
+*.csv
+*.cvs
+*.txt
+ataques.json
+siem.pid
+
+# Pastas a ignorar (pedido do utilizador)
+bases_dados/
+script_original/
+
+# Ambiente virtual e artefactos Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.build/
+.eggs/
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# Jupyter/Colab
+.ipynb_checkpoints/
+
+# Streamlit/cache local
+.streamlit/
